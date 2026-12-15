@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Daftar Buku</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Daftar Buku</h1>
+        <ul>
+            {% for book in books %}
+                <li>{{ book.title }} oleh {{ book.author }}</li>
+            {% endfor %}
+        </ul>
+
+    </div>
+</body>
+</html>
